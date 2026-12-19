@@ -30,7 +30,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="../assets/site.css?v=f6ff27e7">
   <script src="../assets/lang.js"></script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "A file naming convention for documents that lasts", "description": "A file naming convention for documents that lasts: date, sender, type. With examples, rules for special characters and how to name PDFs automatically.", "inLanguage": "en", "datePublished": "2026-11-18", "dateModified": "2026-11-18", "author": {"@type": "Person", "name": "Silvan", "jobTitle": "Founder of TidyScan", "worksFor": {"@type": "Organization", "name": "TidyScan", "url": "https://tidyscan.org"}}, "publisher": {"@type": "Organization", "name": "TidyScan", "url": "https://tidyscan.org"}, "mainEntityOfPage": "https://tidyscan.org/file-naming-convention/", "image": "https://tidyscan.org/assets/ratgeber/dokumente-richtig-benennen-vorher-nachher-en-1600.webp"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "A file naming convention for documents that lasts", "description": "A file naming convention for documents that lasts: date, sender, type. With examples, rules for special characters and how to name PDFs automatically.", "inLanguage": "en", "datePublished": "2026-11-18", "dateModified": "2026-12-19", "author": {"@type": "Person", "name": "Silvan", "jobTitle": "Founder of TidyScan", "worksFor": {"@type": "Organization", "name": "TidyScan", "url": "https://tidyscan.org"}}, "publisher": {"@type": "Organization", "name": "TidyScan", "url": "https://tidyscan.org"}, "mainEntityOfPage": "https://tidyscan.org/file-naming-convention/", "image": "https://tidyscan.org/assets/ratgeber/dokumente-richtig-benennen-vorher-nachher-en-1600.webp"}</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -57,7 +57,7 @@
   <main id="main" class="wrap guide">
     <p class="kicker"><a href="../ratgeber/">Guide</a></p>
     <h1>A file naming convention for documents that lasts</h1>
-    <p class="updated">Updated 18 November 2026 · Silvan, founder of TidyScan · 6 min read</p>
+    <p class="updated">Updated 19 December 2026 · Silvan, founder of TidyScan · 8 min read</p>
     
 <p class="lead">A folder full of files called <code>Scan_001.pdf</code>, <code>Scan_002.pdf</code> and <code>IMG_4412.jpg</code> is not an archive, it's a pile. The difference between the two is the file name. With a fixed file naming convention you find every document by searching, see it in the right order and need fewer folders. Here is a naming convention that works equally well for invoices, contracts, medical reports and tax documents, and how to name documents automatically instead of typing every name by hand.</p>
 
@@ -101,6 +101,37 @@
 <p><strong>Accents and umlauts?</strong> Modern systems handle them. If you exchange files with older programs or across operating systems, leave them out.</p>
 <p><strong>For Swiss QR bills, the amount goes at the end:</strong> <code>…_CHF89.50</code>. Then you see the cost straight from the file list.</p>
 
+<h2 id="folders">Folder naming convention: same idea, fewer parts</h2>
+<p>File names carry the date. Folder names carry the topic. A folder naming convention that holds up has three parts at most:</p>
+<p><code>NN_Topic</code> or <code>NN_Topic_Subtopic</code></p>
+<ul>
+  <li><strong>Two-digit number first:</strong> <code>01_Home</code>, <code>02_Finance</code>. It fixes the order on every system, regardless of language or alphabet. <code>00_Inbox</code> for anything unclear stays on top.</li>
+  <li><strong>One or two words, no dates:</strong> the year is already in every file name. The exception is taxes, where one subfolder per year (<code>03_Taxes/2026</code>) matches how the tax office asks.</li>
+  <li><strong>Same rules as files:</strong> underscore between parts, no spaces, none of the characters Windows forbids, and no accents if folders are shared across systems.</li>
+  <li><strong>Two levels at most:</strong> <code>04_Insurance/Health</code> is fine, <code>04_Insurance/Health/2026/Claims</code> is a maze.</li>
+</ul>
+<p>A complete set of ten folders, as a ZIP to unpack and as a PDF, is in the guide <a href="../folder-structure-template/">folder structure template</a>.</p>
+
+<h2 id="contracts">How should you name contracts?</h2>
+<p>Contracts are the documents you open least often and need most urgently, usually when you want to cancel. The same scheme works, with two details:</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th scope="col">Document</th><th scope="col">Example</th><th scope="col">Which date</th></tr></thead>
+  <tbody>
+    <tr><td>Lease</td><td><code>20260901_Lakeview-Lettings_Lease_Flat.pdf</code></td><td>start of the lease</td></tr>
+    <tr><td>Employment contract</td><td><code>20260115_Example-Ltd_Contract_Employment.pdf</code></td><td>signing date</td></tr>
+    <tr><td>Insurance policy</td><td><code>20260101_HealthInsurer_Policy_2026.pdf</code></td><td>start of cover</td></tr>
+    <tr><td>Subscription with end date</td><td><code>20261118_Seenet_Contract_Fibre-until-202811.pdf</code></td><td>start, end date in the topic</td></tr>
+    <tr><td>Amendment</td><td><code>20270301_Lakeview-Lettings_Amendment_Rent.pdf</code></td><td>date of the amendment</td></tr>
+  </tbody>
+</table>
+</div>
+<ul>
+  <li><strong>The end date belongs in the topic</strong> if there is one. Then a search for «until-2028» shows every contract you need to renew or cancel that year.</li>
+  <li><strong>Amendments get their own file</strong> with their own date and the same sender, so they line up right after the original contract.</li>
+</ul>
+<p>Keep signed originals on paper as long as the contract runs. How long to keep the rest is in the guide <a href="../record-retention-periods/">record retention periods</a>.</p>
+
 <h2 id="manual-or-automatic">Name documents by hand or automatically?</h2>
 <p>By hand, one name takes about half a minute: find the date, copy the sender, think about the type. At ten documents a month that's doable. The problem isn't time, it's discipline: after three months the first file is called <code>Scan_001.pdf</code> again.</p>
 <p>Naming automatically means an app reads the document and suggests the name. This is how TidyScan does it:</p>
@@ -137,7 +168,7 @@
 
     <section class="guide-faq" id="faq">
       <h2>Frequent questions</h2>
-      <details class="faq-item"><summary>Why not just one folder per year?</summary><p>Because the year is already in the file name. Folders by topic plus the date in the name give you both: the topic through the folder, the time through the sort order.</p></details><details class="faq-item"><summary>Should I rename old files?</summary><p>Don&#x27;t start with the backlog. Name everything new correctly from today, and rename old files only when you open them anyway.</p></details><details class="faq-item"><summary>How can I name PDFs automatically?</summary><p>With an app that reads the content. TidyScan recognises date, sender and type on the phone and suggests the name, also for PDFs you share from emails.</p></details><details class="faq-item"><summary>Does the naming convention work for photos?</summary><p>For documents, yes. For holiday photos the date the camera already puts in the name is usually enough.</p></details>
+      <details class="faq-item"><summary>Why not just one folder per year?</summary><p>Because the year is already in the file name. Folders by topic plus the date in the name give you both: the topic through the folder, the time through the sort order.</p></details><details class="faq-item"><summary>Should I rename old files?</summary><p>Don&#x27;t start with the backlog. Name everything new correctly from today, and rename old files only when you open them anyway.</p></details><details class="faq-item"><summary>How can I name PDFs automatically?</summary><p>With an app that reads the content. TidyScan recognises date, sender and type on the phone and suggests the name, also for PDFs you share from emails.</p></details><details class="faq-item"><summary>What is a good folder naming convention?</summary><p>A two-digit number, an underscore and one or two words: 01_Home, 02_Finance, 03_Taxes. The number fixes the order, the words say what&#x27;s inside. No dates in folder names, except one subfolder per year for taxes.</p></details><details class="faq-item"><summary>How should I name a contract?</summary><p>Use the start date or signing date, the other party, the type and the subject: 20260901_Lakeview-Lettings_Lease_Flat.pdf. Add the end date to the topic if the contract has one, so you see when to renew or cancel.</p></details><details class="faq-item"><summary>Does the naming convention work for photos?</summary><p>For documents, yes. For holiday photos the date the camera already puts in the name is usually enough.</p></details>
     </section>
   </main>
   <footer class="site-footer">
