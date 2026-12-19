@@ -62,7 +62,7 @@
   </header>
   <main id="main" class="wrap legal">
     <h1>Privacy policy</h1>
-    <p class="updated">Last updated: 23 November 2026</p>
+    <p class="updated">Last updated: 6 December 2026</p>
     <p class="lead">This privacy policy explains which personal data the TidyScan Android app and this website process, for what purpose, and what rights you have. It is based on the Swiss Federal Act on Data Protection (FADP) and, where it applies, the EU General Data Protection Regulation (GDPR).</p>
     <p class="note">This is a translation. If versions differ, the German version applies.</p>
     <nav class="toc card" aria-label="Contents"><p><strong>Contents</strong></p><ul><li><a href="#controller">1. Who is responsible</a></li><li><a href="#summary">2. In brief</a></li><li><a href="#device">3. Data on your phone</a></li><li><a href="#scanning">4. Scanning and offline text recognition</a></li><li><a href="#ai">5. Optional AI naming (Google Gemini)</a></li><li><a href="#purchases">6. Subscriptions and purchases</a></li><li><a href="#security">7. Server, security and logs</a></li><li><a href="#providers">8. Service providers and transfers abroad</a></li><li><a href="#retention">9. How long data is kept</a></li><li><a href="#delete">10. Delete your data</a></li><li><a href="#website">11. This website</a></li><li><a href="#rights">12. Your rights</a></li><li><a href="#children">13. Children</a></li><li><a href="#changes">14. Changes</a></li><li><a href="#imprint">15. Legal notice</a></li></ul></nav>
@@ -94,7 +94,15 @@
 <h3>With your own Gemini API key</h3>
 <p>The request goes directly from your phone to Google; the TidyScan server is not involved. The terms of your key apply. Please note: for users outside Switzerland, the EEA and the United Kingdom, Google may use content sent with a key in its free tier to improve its products, and human reviewers may read it. With your own key, TidyScan does not count AI scans; only the limits of your key at Google apply.</p></section><section id="purchases"><h2>6. Subscriptions and purchases</h2>
 <p>Payments are processed by Google Play under Google’s terms. TidyScan never receives your payment details. To activate your plan, the app sends the purchase token to the TidyScan server, which checks it with the Google Play Developer API.</p>
-<p>Legal basis: performance of the contract (Art. 6(1)(b) GDPR).</p></section><section id="security"><h2>7. Server, security and logs</h2>
+<p>Legal basis: performance of the contract (Art. 6(1)(b) GDPR).</p>
+<h3 id="referral">Refer a friend: terms and data</h3>
+<ul>
+<li>Subscribers to Pro or Plus find a personal code under the gear icon → “Recommend TidyScan”.</li>
+<li>Anyone who never had a TidyScan subscription can redeem the code in the plans window and gets the first month of Pro free. After that the normal monthly price applies; the subscription can be cancelled any time in Google Play. Google Play checks whether someone already had a subscription.</li>
+<li>As soon as the referred person has paid for the first time after the free month, the referrer’s next payment moves 30 days later. Condition: the referrer’s subscription is still running and renews automatically. The check runs once a day.</li>
+<li>At most 12 free months per referrer within 365 days. No cash payout. You cannot redeem your own code. Rewards are void in case of abuse (e.g. fake accounts). TidyScan may end the programme at any time; months already credited remain.</li>
+</ul>
+<p>For this, the server stores with each code the referrer’s purchase token and the number of rewards, and for the referred person the redeemed code, their purchase token, the subscription start date and the status (pending, rewarded, lapsed). No names or contacts are stored; you share the code yourself through an app of your choice. Legal basis: performance of the contract (Art. 6(1)(b) GDPR).</p></section><section id="security"><h2>7. Server, security and logs</h2>
 <p>All connections are encrypted (HTTPS). The database (Cloud Firestore, region Zurich) cannot be accessed by apps directly, only by the server. Firebase App Check with Google Play Integrity checks with Google that requests come from the genuine app.</p>
 <p>Technical logs (time, anonymous user ID, error messages, never document content) are kept by Google Cloud for about 30 days for operation and troubleshooting. Legal basis: legitimate interest in secure and reliable operation (Art. 6(1)(f) GDPR).</p></section><section id="providers"><h2>8. Service providers and transfers abroad</h2>
 <p>TidyScan uses Google as service provider: Google Cloud and Firebase (server, database, anonymous sign-in, App Check), the Gemini API (AI naming) and Google Play (distribution and payments). The server and the database are located in Zurich. Gemini requests may be processed in Google data centres in other countries, including the USA.</p>
